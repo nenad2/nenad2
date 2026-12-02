@@ -4,7 +4,10 @@ Computer Science and Informatics student at the **Faculty of Electronic Engineer
 
 - 🔨 Currently working on the **modernization of Arhiva blanketa** for SICEF. It's a Laravel rebuild of the faculty's exam archive, live at [alpha.sicef.info](https://alpha.sicef.info).
 - 🤖 I use **Claude Code** and **Gemini** day to day. I plan first, give the agent the right context, then review and test what comes out.
-- ⚽ I run [IT Liga++ Niš](https://itliganis.rs), a football league for IT companies. I automated its match reports with a custom Claude skill (PDF → Excel).
+- ⚽ I run [IT Liga++ Niš](https://itliganis.rs), a football league for IT companies. For it I built:
+  - [**zapisnik.itliganis.rs**](https://zapisnik.itliganis.rs): my own idea, built from scratch. A live match-report app (clock, goals, cards, fouls, timeline, PDF export) that is now the league's official match report.
+  - [**rezultati.itliganis.rs**](https://rezultati.itliganis.rs): a Next.js results site with fixtures, standings and top scorers, synced with the league workbook.
+  - A custom Claude skill that turns PDF match reports into the league's Excel forms.
 - 🎨 Background in UI/UX and web design (Figma, Adobe XD) and frontend (HTML, CSS, JavaScript).
 
 ### Featured project
@@ -13,7 +16,7 @@ Computer Science and Informatics student at the **Faculty of Electronic Engineer
 
 ### Tech
 
-`JavaScript` `HTML` `CSS` `PHP / Laravel` `Tailwind CSS` `Alpine.js` `C#` `Java` `C / C++` `Figma`
+`JavaScript` `HTML` `CSS` `Next.js` `PHP / Laravel` `Tailwind CSS` `Alpine.js` `C#` `Java` `C / C++` `Figma`
 
 **AI tools:** Claude Code · Claude skills · Gemini
 
