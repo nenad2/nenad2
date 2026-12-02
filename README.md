@@ -6,7 +6,7 @@ Computer Science and Informatics student at the **Faculty of Electronic Engineer
 - 🤖 I use **Claude Code** and **Gemini** day to day. I plan first, give the agent the right context, then review and test what comes out.
 - ⚽ I run [IT Liga++ Niš](https://itliganis.rs), a football league for IT companies. For it I built:
   - [**zapisnik.itliganis.rs**](https://zapisnik.itliganis.rs): my own idea, built from scratch. A live match-report app (clock, goals, cards, fouls, timeline, PDF export) that is now the league's official match report.
-  - [**rezultati.itliganis.rs**](https://rezultati.itliganis.rs): a Next.js results site with fixtures, standings and top scorers, synced with the league workbook.
+  - [**rezultati.itliganis.rs**](https://rezultati.itliganis.rs): a Next.js results site built with Claude, with fixtures, standings and top scorers, synced with the league workbook. I corrected the AI where it misunderstood the site's purpose and reworked most of the mobile frontend.
   - A custom Claude skill that turns PDF match reports into the league's Excel forms.
 - 🎨 Background in UI/UX and web design (Figma, Adobe XD) and frontend (HTML, CSS, JavaScript).
 
